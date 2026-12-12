@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "Al-Haris: Hybrid Security System"
+type: software
+
+authors:
+  - family-names: "Almatari"
+    given-names: "Fadl Abdo Hussien"
+
+repository-code: "https://github.com/Fadl711/Al-Haris"
+url: "https://github.com/Fadl711/Al-Haris"
+
+keywords:
+  - Cybersecurity
+  - Hybrid Cryptography
+  - Authenticated Encryption
+  - Secure Messaging
+  - Crypto-Agility
+  - Post-Quantum Migration
+  - Reproducible Research
